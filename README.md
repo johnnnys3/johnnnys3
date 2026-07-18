@@ -12,6 +12,21 @@ I'm a software developer and data analyst focused on building practical web, mob
 
 ## Featured Projects
 
+### [HR Management System](https://github.com/johnnnys3/hr-management-system)
+A web-based HR platform for managing employee records, recruitment, onboarding, payroll, self-service, leave, compensation, benefits, and reporting.
+
+**Tech:** Python, TypeScript, Docker, Caddy
+
+### [Studywise AI](https://github.com/johnnnys3/Studywise-ai)
+An AI-powered study assistant with RAG, document chat, quiz generation, flashcards, and progress tracking.
+
+**Tech:** Python, TypeScript, RAG/LLM tooling
+
+### [Expense Tracker](https://github.com/johnnnys3/Expense-Tracker)
+A full-stack app for logging expenses and tracking totals by month/category, with JWT auth and a Celery-based background job pipeline.
+
+**Tech:** Flask, PostgreSQL, SQLAlchemy, Alembic, Celery, Redis, React, Vite
+
 ### [Job Tracker](https://github.com/johnnnys3/JOB-TRACKER)
 A full-stack job application management platform with authentication, application tracking, interview management, analytics, and deployment-ready infrastructure.
 
@@ -46,11 +61,11 @@ A Flask web application for tracking symptoms, treatments, and possible environm
 
 **Languages:** Python, JavaScript, TypeScript, Dart, SQL  
 **Frontend:** React, Next.js, Tailwind CSS, HTML, CSS  
-**Backend:** Flask, Django, NestJS, Prisma  
-**Databases:** PostgreSQL, SQLite, Firebase, Supabase  
+**Backend:** Flask, Django, NestJS, Prisma, Celery  
+**Databases:** PostgreSQL, SQLite, Firebase, Supabase, Redis  
 **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook  
 **Mobile:** Flutter, Dart, Firebase  
-**Tools:** Git, GitHub, Vercel, Railway, VS Code
+**Tools:** Git, GitHub, Docker, Vercel, Railway, VS Code
 
 ## What I'm Focused On
 
