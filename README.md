@@ -1,90 +1,35 @@
 # Hi, I'm John Kessie 👋
 
-I'm a software developer and data analyst focused on building practical web, mobile, and data-driven applications. My work spans full-stack development, dashboard design, automation, data analysis, and mobile app development.
+**Data Analyst & Software Developer** · Accra, Ghana
 
-## About Me
+I turn messy data into clear dashboards and recommendations, and I build full-stack web apps.
+Computer Science graduate (GCTU), currently in the Blossom Academy Data Analytics programme.
 
-- Building full-stack applications with modern web technologies
-- Exploring data analytics, business intelligence, and visualization
-- Creating mobile apps with Flutter and Firebase
-- Interested in clean UI, secure backend architecture, and practical digital products
-- Currently improving production-ready workflows, documentation, and deployment practices
-
-## Featured Projects
-
-### [HR Management System](https://github.com/johnnnys3/hr-management-system)
-A web-based HR platform for managing employee records, recruitment, onboarding, payroll, self-service, leave, compensation, benefits, and reporting.
-
-**Tech:** Python, TypeScript, Docker, Caddy
-
-### [Studywise AI](https://github.com/johnnnys3/Studywise-ai)
-An AI-powered study assistant with RAG, document chat, quiz generation, flashcards, and progress tracking.
-
-**Tech:** Python, TypeScript, RAG/LLM tooling
-
-### [Expense Tracker](https://github.com/johnnnys3/Expense-Tracker)
-A full-stack app for logging expenses and tracking totals by month/category, with JWT auth and a Celery-based background job pipeline.
-
-**Tech:** Flask, PostgreSQL, SQLAlchemy, Alembic, Celery, Redis, React, Vite
-
-### [Job Tracker](https://github.com/johnnnys3/JOB-TRACKER)
-A full-stack job application management platform with authentication, application tracking, interview management, analytics, and deployment-ready infrastructure.
-
-**Tech:** Next.js, React, TypeScript, NestJS, Prisma, PostgreSQL, Tailwind CSS
-
-### [Photographer Portfolio Website](https://github.com/johnnnys3/Photographer-Portfolio-Website)
-A modern photography portfolio platform with gallery management, admin authentication, image organization, and Supabase backend integration.
-
-**Tech:** Next.js, TypeScript, Tailwind CSS, Supabase, shadcn/ui
-
-### [Pakistan E-Commerce Analytics Dashboard](https://github.com/johnnnys3/Ecommerce-analysis)
-A data analysis project exploring transaction trends, customer behavior, sales performance, payment methods, and business recommendations.
-
-**Tech:** Python, Pandas, NumPy, Matplotlib, Seaborn, ARIMA
-
-### [IMDb Top 250 Movies Analysis](https://github.com/johnnnys3/IMDB_analysis)
-A Python project for scraping, cleaning, analyzing, and visualizing IMDb movie data.
-
-**Tech:** Python, BeautifulSoup, Requests, Pandas, Matplotlib, Jupyter Notebook
-
-### [Task Management System](https://github.com/johnnnys3/task-management-system)
-A Flutter-based task management app for organizing tasks, projects, teams, deadlines, and productivity workflows.
-
-**Tech:** Flutter, Dart, Firebase, Provider, SQLite
-
-### [Chronic Illness Tracker](https://github.com/johnnnys3/CIT)
-A Flask web application for tracking symptoms, treatments, and possible environmental triggers over time.
-
-**Tech:** Python, Flask, SQLite, Bootstrap, Chart.js
-
-## Tech Stack
-
-**Languages:** Python, JavaScript, TypeScript, Dart, SQL  
-**Frontend:** React, Next.js, Tailwind CSS, HTML, CSS  
-**Backend:** Flask, Django, NestJS, Prisma, Celery  
-**Databases:** PostgreSQL, SQLite, Firebase, Supabase, Redis  
-**Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook  
-**Mobile:** Flutter, Dart, Firebase  
-**Tools:** Git, GitHub, Docker, Vercel, Railway, VS Code
-
-## What I'm Focused On
-
-- Building secure and scalable full-stack applications
-- Turning data into clear business insights
-- Creating clean, responsive user interfaces
-- Improving code quality, documentation, and deployment readiness
-
-## GitHub Stats
-
-![John's GitHub stats](https://github-readme-stats.vercel.app/api?username=johnnnys3&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=johnnnys3&layout=compact&theme=default)
-
-## Contact
-
-- GitHub: [johnnnys3](https://github.com/johnnnys3)
-- Email: johnkessie04@gmail.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-johnkessie-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/johnkessie)
+[![Email](https://img.shields.io/badge/Email-johnkessie04%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:johnkessie04@gmail.com)
 
 ---
 
-Thanks for visiting my profile. Feel free to explore my projects and repositories.
+## 📊 Data Analysis
+
+| Project | What it answers | Tools |
+|---|---|---|
+| [Fossil: Demand & Inventory](https://github.com/johnnnys3/fossil-company-analysis) | How can Fossil align production with demand? Found demand fell 41% (2016–2019) and only 63% of stock shipped was sold. | Power BI, Excel |
+| [LA Crime Analysis](https://github.com/johnnnys3/la-crime-analysis) | What crimes happen in Los Angeles, where, when, and how cases end (~1M cases, 2020–2025). | Power BI, Power Query, DAX |
+| [Ghana Rural Electricity](https://github.com/johnnnys3/ghana-dre-electricity) | Which Ghanaian settlements should get grid, solar or mini-grids first? (~25,000 settlements) | Power BI, Power Query |
+| [SQL: Retail Banking](https://github.com/johnnnys3/sql-retail-banking-assessment) · [SQL: Restaurant](https://github.com/johnnnys3/sql-restaurant-management-test) | SQL querying assessments. | SQL |
+
+## 💻 Software Development
+
+| Project | What it does | Tools |
+|---|---|---|
+| [StudyWise AI](https://github.com/johnnnys3/Studywise-ai) | AI study assistant: upload notes, get citation-backed answers, quizzes and flashcards (RAG). | Next.js, TypeScript, FastAPI, PostgreSQL |
+| [Photographer Portfolio](https://github.com/johnnnys3/Photographer-Portfolio-Website) | Portfolio site with galleries, search and a secure admin panel for uploads. | Next.js, TypeScript, Tailwind, Supabase |
+| [HR Management System](https://github.com/johnnnys3/hr-management-system) | HR platform with role-based access, employee records and documents. | Django REST, React, PostgreSQL, Docker |
+| [Expense Tracker](https://github.com/johnnnys3/Expense-Tracker) | Log expenses and track totals by month and category. | Flask, React, PostgreSQL |
+| [Job Tracker](https://github.com/johnnnys3/JOB-TRACKER) | Track job applications and their status. | Full-stack web |
+
+## 🛠️ Tools
+
+**Data:** Excel · Power BI · Power Query · DAX · SQL · Python (Pandas)
+**Software:** TypeScript · JavaScript · React · Next.js · Node.js · Python · Supabase · PostgreSQL · Git · Docker
