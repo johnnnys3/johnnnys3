@@ -3,7 +3,6 @@
 **Data Analyst & Software Developer** · Accra, Ghana
 
 I turn messy data into clear dashboards and recommendations, and I build full-stack web apps.
-Computer Science graduate (GCTU), currently in the Blossom Academy Data Analytics programme.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-johnkessie-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/johnkessie)
 [![Email](https://img.shields.io/badge/Email-johnkessie04%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:johnkessie04@gmail.com)
