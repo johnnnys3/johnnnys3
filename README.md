@@ -17,7 +17,7 @@ I turn messy data into clear dashboards and recommendations, and I build full-st
 | [LA Crime Analysis](https://github.com/johnnnys3/la-crime-analysis) | What crimes happen in Los Angeles, where, when, and how cases end (~1M cases, 2020–2025). | Power BI, Power Query, DAX |
 | [Ghana Rural Electricity](https://github.com/johnnnys3/ghana-dre-electricity) | Which Ghanaian settlements should get grid, solar or mini-grids first? (~25,000 settlements) | Power BI, Power Query |
 
-## 🎓 Learning Projects (Blossom Academy)
+## 🎓 Learning Projects 
 
 Assessments and practice work from the Data Analytics programme, each with a README covering the skills shown, file structure and how to open it.
 
